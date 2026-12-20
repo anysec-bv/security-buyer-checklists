@@ -1,0 +1,2 @@
+item_id,description,source_system,account_or_region,collected_by,collected_at_utc,method_tool_version,sha256,storage_location,access_log
+E-001,"Memory capture of <host role>",<hostname>,<account/region>,<name>,YYYY-MM-DDTHH:MM:SSZ,"<tool> <version>",<hash>,<read-only location>,"<name, date, purpose>; ..."
